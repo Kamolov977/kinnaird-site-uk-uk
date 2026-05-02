@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kinnaird House</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#0b0b0b;color:#fff;}
+nav{position:fixed;width:100%;top:0;background:#000;padding:15px;display:flex;justify-content:space-between;}
+nav a{color:#fff;margin-left:15px;text-decoration:none;}
+
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+.hero h1{font-size:50px;}
+.btn{padding:12px 30px;background:#fff;color:#000;margin-top:20px;text-decoration:none;}
+
+.section{padding:80px 20px;max-width:1000px;margin:auto;}
+
+.card{background:#111;padding:20px;margin-top:10px;border-radius:10px;}
+
+input,textarea{width:100%;padding:10px;margin-top:10px;background:#111;color:#fff;border:none;}
+
+button{padding:12px;width:100%;margin-top:10px;background:#fff;border:none;}
+
+footer{text-align:center;padding:20px;background:#000;color:#777;}
+</style>
+
+<script>
+function sendToWhatsApp(){
+    let name = document.getElementById("name").value;
+    let msg = document.getElementById("msg").value;
+
+    let text = "New request:%0AName: " + name + "%0AMessage: " + msg;
+    window.open("https://wa.me/447000000000?text=" + text, "_blank");
+}
+</script>
+
+</head>
+
+<body>
+
+<nav>
+<div>KINNAIRD</div>
+<div>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Premium Business Centre</h1>
+<p>London</p>
+<a href="#contact" class="btn">Contact Us</a>
+</section>
+
+<section id="about" class="section">
+<h2>About</h2>
+<p>Prestigious office space in central London. Ideal for companies and startups.</p>
+</section>
+
+<section class="section">
+<h2>Benefits</h2>
+<div class="card">📍 Central Location</div>
+<div class="card">🕒 24/7 Access</div>
+<div class="card">🔒 Secure Building</div>
+</section>
+
+<section id="contact" class="section">
+<h2>Send Request</h2>
+
+<input id="name" placeholder="Your Name">
+<textarea id="msg" placeholder="Your Message"></textarea>
+<button onclick="sendToWhatsApp()">Send via WhatsApp</button>
+
+<p style="margin-top:20px;">
+📍 1 Pall Mall East, London<br>
+📞 +44 20 7930 9655
+</p>
+</section>
+
+<footer>
+© 2026 Kinnaird House
+</footer>
+
+</body>
+</html>
